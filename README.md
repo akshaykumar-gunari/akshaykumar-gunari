@@ -46,22 +46,25 @@ Embedded Systems: ARM Cortex-M4, Sensor Integration, Firmware Development
 
 ## 🚀 Professional Experience
 
-- **Software Engineer - 2** at **Juniper Networks** (Mar 2024 - Present)
+- **Software Engineer - 3** at **Juniper Networks** (July 2025 - Present)
+  - Currently responsible for developing and maintaining Linux kernel drivers for QFX-5K switches, including hardware bring-up, debugging, performance tuning, and system-level optimizations to deliver stable, high-throughput networking capabilities.
+  
+- **Software Engineer - 2** at **Juniper Networks** (March 2024 - June 2025)
   - Development of daemons on Junos EVO OS for Routing Engines on QFX-5K Series Switches.
   - Linux Platform Development for Data Center Networking Switches.
 
-- **System Software Designer - 2** at **AMD - Linux Platform Driver Team** (May 2023 - Mar 2024)
+- **System Software Designer - 2** at **AMD - Linux Platform Driver Team** (May 2023 - March 2024)
   - DMA and Non-Transparent Bridge device driver development for Server Platforms.
   - Developed custom performance evaluation tools (dma-perf) by integrating dma-test and ntb_perf.
   
-- **System Software Designer - 1** at **AMD - Sensor Fusion Hub Team** (Jul 2021 - May 2023)
+- **System Software Designer - 1** at **AMD - Sensor Fusion Hub Team** (July 2021 - May 2023)
   - Enabled Human Presence Detection sensors (TDK CH201, Altek Sunny M1) and Ambient Light Sensors on ARM Cortex-M4.
   - Ported Zephyr RTOS to ARM Cortex-M4 co-processor for sensor management.
   - Received multiple Spotlight Awards for sensor enablement and firmware feature development.
 
 ## 🏆 Achievements & Awards
 
-- 3× **Spotlight Awards at AMD** (Dec 2021, Jan 2022, Dec 2022)
+- 3× **Spotlight Awards at AMD** (December 2021, January 2022, December 2022)
   - For enabling TDK InvenSense HPD Sensor, measuring firmware boot timestamps, and device bring-up contributions.
 - **Patent Filing**: "System for Attention-Based Decomposition of 3D Point Clouds" (Mar 2022).
 - **Kaggle Competition**: Ranked 52/1342 in "Categorical Feature Encoding Challenge" (Dec 2019).
