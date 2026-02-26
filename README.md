@@ -119,6 +119,22 @@ Embedded Systems: ARM Cortex-M4, Sensor Integration, Firmware Development
       Attention-Based Decomposition Network for point clouds.
     </td>
   </tr>
+    <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/-Machine_Learning-black?style=for-the-badge&logo=python&logoColor=white" alt="Machine Learning"/>
+      <br />
+      <b>Progressive Clustering</b>
+      <br />
+      Framework for finding arbitrarily shaped clusters in dynamically growing datasets.
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/-Deep_Learning-black?style=for-the-badge&logo=tensorflow&logoColor=white" alt="Deep Learning"/>
+      <br />
+      <b>Progressive Clustering</b>
+      <br />
+      An Unsupervised Approach Towards Continual Knowledge Acquisition of Incremental Data.
+    </td>
+  </tr>
 </table>
 
 </div>
