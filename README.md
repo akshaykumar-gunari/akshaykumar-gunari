@@ -2,6 +2,7 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/Linux-Platform_Development-blue?style=for-the-badge&logo=linux&logoColor=white" alt="Linux Platform Development">
+  <img src="https://img.shields.io/badge/SONiC-Network_OS-red?style=for-the-badge" alt="SONiC Network OS">
   <img src="https://img.shields.io/badge/Kernel-Device_Drivers-orange?style=for-the-badge&logo=linux&logoColor=white" alt="Kernel Device Drivers">
   <img src="https://img.shields.io/badge/AI-Machine_Learning-green?style=for-the-badge&logo=tensorflow&logoColor=white" alt="AI/ML">
   <img src="https://img.shields.io/badge/RTOS-Zephyr-blue?style=for-the-badge&logo=zephyr&logoColor=white" alt="RTOS">
@@ -9,10 +10,12 @@
 
 ## 💻 About Me
 
-I'm a Software Engineer with expertise in Linux platform development, kernel programming, and embedded systems. Currently working at Juniper Networks on Linux platform development for networking switches, I bring experience from AMD where I focused on DMA/NTB device drivers and sensor fusion development.
+I'm a Software Engineer who enjoys working close to the hardware, where Linux, kernel drivers, and embedded systems meet. At **HPE Juniper Networks**, I work on **SONiC**, the open-source network operating system, for **QFX-5K Series** data center switches, building on my earlier platform work on the same switches with Junos EVO.
 
-- 🔭 I'm currently working on **Linux Platform Development for QFX-5K Series Switches** using Junos EVO OS.
-- 🌱 I'm pursuing **MTech in AI/ML at Birla Institute of Technology, Pilani**.
+Before that, I was at **AMD**, where I developed DMA and NTB device drivers for server platforms and brought up sensors on Zephyr RTOS. I also hold an **MTech in AI/ML from BITS Pilani** and have published research in computer vision and deep learning.
+
+- 🔭 I'm currently working on **SONiC OS for QFX-5K Series Switches** at **HPE Juniper Networks**.
+- 🎓 I've completed my **MTech in AI/ML at Birla Institute of Technology and Science (BITS), Pilani**.
 - 💡 I've filed a patent on **Attention-Based Decomposition of 3D Point Clouds**.
 - 📝 I've published **4 research papers** in computer vision and deep learning.
 - 🧿 My research interests include **progressive clustering, 3D point cloud decomposition, and transfer learning**.
@@ -31,6 +34,10 @@ OS & Kernel: Linux Kernel Programming, Device Drivers, RTOS (Zephyr), Yocto Proj
 ```
 
 ```
+Network Operating Systems: SONiC, Junos EVO
+```
+
+```
 Hardware Interfaces: I2C, DMA Controllers, Non-Transparent Bridge (NTB)
 ```
 
@@ -46,8 +53,9 @@ Embedded Systems: ARM Cortex-M4, Sensor Integration, Firmware Development
 
 ## 🚀 Professional Experience
 
-- **Software Engineer - 3** at **Juniper Networks** (July 2025 - Present)
-  - Currently responsible for developing and maintaining Linux kernel drivers for QFX-5K switches, including hardware bring-up, debugging, performance tuning, and system-level optimizations to deliver stable, high-throughput networking capabilities.
+- **Software Engineer - 3** at **HPE Juniper Networks** (July 2025 - Present)
+  - Working on SONiC OS for QFX-5K Series Switches, following earlier work on Junos EVO OS.
+  - Developing and maintaining Linux kernel drivers for QFX-5K switches, including hardware bring-up, debugging, performance tuning, and system-level optimizations to deliver stable, high-throughput networking capabilities.
   
 - **Software Engineer - 2** at **Juniper Networks** (March 2024 - June 2025)
   - Development of daemons on Junos EVO OS for Routing Engines on QFX-5K Series Switches.
@@ -126,13 +134,6 @@ Embedded Systems: ARM Cortex-M4, Sensor Integration, Firmware Development
 ## 📊 GitHub Stats & Activities
 
 <div align="center">
-  <!-- GitHub Profile Trophy -->
-  <img src="https://github-profile-trophy.vercel.app/?username=akshaykumar-gunari&theme=darkhub&column=7&margin-w=15&margin-h=15&no-bg=true&no-frame=true" alt="GitHub Trophies" width="100%" />
-</div>
-
-<br>
-
-<div align="center">
   <!-- GitHub Stats -->
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=akshaykumar-gunari&show_icons=true&count_private=true&include_all_commits=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
   
@@ -145,13 +146,6 @@ Embedded Systems: ARM Cortex-M4, Sensor Integration, Firmware Development
 <div align="center">
   <!-- GitHub Streak -->
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=akshaykumar-gunari&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub Streak" width="70%" />
-</div>
-
-<br>
-
-<div align="center">
-  <!-- GitHub Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=akshaykumar-gunari&theme=github-dark&hide_border=true" alt="GitHub Activity Graph" width="100%" />
 </div>
 
 <br>
@@ -177,7 +171,7 @@ Embedded Systems: ARM Cortex-M4, Sensor Integration, Firmware Development
 <div align="center">
   <a href="https://linkedin.com/in/akshaykumar-gunari-59b132167/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:akshaygunari@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-  <a href="https://github.com/AkshaykumarGun2"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://github.com/akshaykumar-gunari"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </div>
 
 ---
